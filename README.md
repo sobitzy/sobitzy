@@ -1,8 +1,10 @@
-- 👋 Hi, I’m @sobitzy
-- 👀 I’m interested in data science and AI engineering
-- 🌱 I’m currently learning Java and Python
-- 📫 How to reach me:
-	@davidj101207@gmail.com and @davidssvisions on ig
+### Hey there, I'm David (@sobitzy) 👋
+
+- 🔭 IT student passionate about building practical software and exploring AI.
+- 👀 Interested in Data Science, Artificial Intelligence, and full-stack web apps.
+- 🌱 Currently learning & practicing **Java**, **Python**, and modern web tools.
+- 💡 Always building small side projects and experimenting with new tech.
+- 📫 How to reach me: [davidj101207@gmail.com](mailto:davidj101207@gmail.com) | IG: [@davidssvisions](https://instagram.com/davidssvisions)
 
 <!---
 sobitzy/sobitzy is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
