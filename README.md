@@ -1,13 +1,24 @@
 # Hey there, I'm David (@sobitzy) 👋
 
-IT student passionate about building practical software and exploring artificial intelligence.
+## About Me
 
-## About
+I'm an Information Technology student at the University of Santo Tomas, currently in the GCI World September 2026 Batch. I'm passionate about building practical software and exploring artificial intelligence.
 
-- Interested in **Data Science**, **Artificial Intelligence**, and full-stack web applications
-- Currently learning and practicing **Java**, **C++**, **Python**, and modern web tools
-- Always building small side projects and experimenting with new technologies
+## Interests
 
-## Connect
+- Data Science
+- Artificial Intelligence
+- Full-stack web applications
+- Building small side projects
+- Exploring and experimenting with new technologies
+
+## Currently Learning
+
+- Java
+- C++
+- Python
+- Modern web development tools
+
+## Contact
 
 - Email: [davidj101207@gmail.com](mailto:davidj101207@gmail.com)
