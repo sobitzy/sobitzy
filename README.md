@@ -21,3 +21,4 @@ I'm an Information Technology student at the University of Santo Tomas, currentl
 ## Contact
 
 - Email: [davidj101207@gmail.com](mailto:davidj101207@gmail.com)
+- LinkedIn: [David Gutierrez](https://www.linkedin.com/in/david-jed-gutierrez-400019412/)
