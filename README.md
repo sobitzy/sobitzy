@@ -1,4 +1,4 @@
-# Hey there, I'm David (@sobitzy) 👋
+# Hey there, I'm David Jed Gutierrez (@sobitzy) 👋
 
 ## About Me
 
@@ -10,7 +10,6 @@ I'm an Information Technology student at the University of Santo Tomas, currentl
 - Artificial Intelligence
 - Full-stack web applications
 - Building small side projects
-- Exploring and experimenting with new technologies
 
 ## Currently Learning
 
